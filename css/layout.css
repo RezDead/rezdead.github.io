@@ -128,6 +128,18 @@ body {
   height: auto;
 }
 
+.project-header-video {
+  width: 100%;
+  height: auto;
+}
+
+.responsive-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  display: block;
+}
+
 #project-details {
   display: flex;
   flex-direction: column;

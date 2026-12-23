@@ -10,12 +10,11 @@ html {
 }
 
 body {
+  background-color: #1e211f;
   margin: 0;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-
-
 
 
 /* Main Page Layout */

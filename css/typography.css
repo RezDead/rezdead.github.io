@@ -3,36 +3,50 @@ body {
 }
 
 .nav-title {
+  color: #F0F2EF;
   font-weight: 700;
   font-size: 24px;
 }
 
+.nav-spacer {
+  color: #F0F2EF;
+  padding: 0px 10px;
+  font-weight: 700;
+  font-size: 18px;
+}
+
 .button-text {
+  color: #F0F2EF;
   font-size: 14px;
   font-weight: 700;
 }
 
 .image-caption {
+  color: #F0F2EF;
   font-size: 14px;
   font-weight: 500;
 }
 
 .main-title {
+  color: #F0F2EF;
   font-size: 40px;
   font-weight: 700;
 }
 
 .subheader-text {
+  color: #F0F2EF;
   font-size: 20px;
   font-weight: 700;
 }
 
 .body-text {
+  color: #F0F2EF;
   font-size: 16px;
   font-weight: 500;
 }
 
 .project-card-text {
+  color: #F0F2EF;
   overflow: hidden;
   text-overflow: ellipsis;
   display: -webkit-box;
@@ -41,6 +55,7 @@ body {
 }
 
 .project-title {
+  color: #F0F2EF;
   overflow: hidden;
   text-overflow: ellipsis;
   display: -webkit-box;

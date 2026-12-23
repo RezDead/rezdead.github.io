@@ -2,6 +2,7 @@
 /* Icons */
 
 .right-arrow-icon {
+  color: #F0F2EF;
   width: 16px;
   height: 16px;
   margin-top: 1px;
@@ -27,6 +28,7 @@ a.icon-link:hover {
 /* Navbar Styling */
 
 .navbar {
+  background-color: #131514;
   width: 100%;
   padding: 30px 50px;
   display: flex;
@@ -37,8 +39,17 @@ a.icon-link:hover {
   left: 0;
 }
 
+.nav-title-section{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position:static;
+  top: 0;
+  left: 0;
+}
+
 .nav-title-link {
-  color: black;
+  color: #F0F2EF;
   text-decoration: none;
 }
 
@@ -50,7 +61,7 @@ a.icon-link:hover {
 @media only screen and (max-width: 800px) {
   .navbar {
     padding: 20px 20px;
-    background-color: white
+    background-color: #F0F2EF
   }
 }
 
@@ -59,9 +70,9 @@ a.icon-link:hover {
 
 a.button {
   padding: 8px 16px;
-  border: 3px solid #141414;
+  border: 3px solid #F0F2EF;
   border-radius: 50px;
-  color: black;
+  color: #F0F2EF;
   text-decoration: none;
   width: fit-content;
   display: flex;
@@ -90,7 +101,7 @@ a.button:hover {
 /* Link Styling */
 a.no-underline {
   text-decoration: none;
-  color: black
+  color: #F0F2EF
 }
 
 a.no-underline:hover {

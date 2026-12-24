@@ -45,6 +45,13 @@ body {
   font-weight: 500;
 }
 
+.body-text-indent {
+  color: #F0F2EF;
+  font-size: 16px;
+  font-weight: 500;
+  text-indent: 30px;
+}
+
 .project-card-text {
   color: #F0F2EF;
   overflow: hidden;

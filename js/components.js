@@ -7,7 +7,7 @@ class ReusableHeader  extends HTMLElement {
         <div class="navbar">
             <div class="nav-title-section">
                 <a class="nav-title-link" href="${siteAsset('index.html')}">
-                    <span class="nav-title">Home</span>
+                    <span class="nav-title">About Me</span>
                 </a>
 
                 <span class="nav-spacer">//</span>
@@ -25,7 +25,7 @@ class ReusableHeader  extends HTMLElement {
                 <span class="nav-spacer">//</span>
 
                 <a class="nav-title-link" href="${siteAsset('index.html')}">
-                    <span class="nav-title">Art</span>
+                    <span class="nav-title">3D Art</span>
                 </a>
                 
                 <span class="nav-spacer">//</span>

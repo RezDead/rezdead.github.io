@@ -15,6 +15,12 @@ body {
   font-size: 18px;
 }
 
+.proficiency {
+  color: #F0F2EF;
+  font-weight: 500;
+  font-size: 18px;
+}
+
 .button-text {
   color: #F0F2EF;
   font-size: 14px;
@@ -36,6 +42,12 @@ body {
 .subheader-text {
   color: #F0F2EF;
   font-size: 20px;
+  font-weight: 700;
+}
+
+.subsection-text {
+  color: #F0F2EF;
+  font-size: 18px;
   font-weight: 700;
 }
 

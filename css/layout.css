@@ -147,6 +147,30 @@ body {
   display: block;
 }
 
+#proficiencies {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.proficiencies-content {
+  display: inline-flex;
+  flex-direction: row;
+}
+
+.proficiencies-content .proficiency:not(:last-child):not(:first-child)::after {
+  content: "•";
+  margin: 0 10px;
+  color: #888;
+}
+
+.proficiencies-content .subsection-text:first-of-type {
+  display: inline-block;
+  font-weight: bold;
+  color: #F0F2EF;
+  margin-right: 10px;
+}
+
 #project-details {
   display: flex;
   flex-direction: column;
